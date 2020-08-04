@@ -41,6 +41,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	Abarcan muchas áreas, tales como un blog de noticias, tiendas, carreras, shop y Running teams en Rosario.
 * 	Tienen mucho contenido sobre las carreras en general.
 * 	Muy buena calidad en los contenidos audiovisuales, tales como videos, fotos, etc.
+
 **Desventajas**
 * 	Está todo bastante desordenado, si bien el contenido visual es muy bueno, cuando entras a la página no es muy “amigable”.
 * 	Hay demasiadas publicidades, que impiden ver el contenido que uno busca (como puede ser saber que carreras hay, cuando van a empezar a organizar eventos, etc.)
@@ -51,6 +52,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	Posee un buscador de carreras, lo cual es algo muy bueno para aquellos interesados en la competición o en correr maratones.
 * 	También destina una parte del home para mostrar en pantalla aquellas carreras que se encuentran más próximas.
 * 	Brinda distintos planes de entrenamiento dependiendo si es “tu primer carrera”, “media maratón“, “maratón completa”, entre otras.
+
 **Desventajas**
 * 	Ni bien ingresamos a la página podemos encontrar una amplia gama de cosas como las carreras mas cercanas, los tweets escritos por la propia página, noticias, planes de entrenamiento, entre otras cosas, por lo que se puede decir que hay una “sobrecarga de información” hacia los usuarios en la página principal.
 * 	Tampoco cuenta con un espacio donde los usuarios puedan compartir opiniones, experiencias, consejos, etc.
@@ -61,6 +63,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	Además de poseer noticias relacionadas al running, también abarca otros ámbitos importantes como la salud, la nutrición, la motivación, entre otras.
 * 	Posee un apartado de consejos que es de mucha utilidad tanto para corredores experimentados como para gente que recién está iniciando en el ámbito del running
 * 	Posee distintos planes de entrenamiento dependiendo de los kilómetros que uno esté dispuesto a correr. El rango varía entre los 5 km hasta los 42 km.
+
 **Desventajas**
 * 	Si bien podemos encontrar la información de contacto, no hay un apartado diseñado especialmente para que un usuario pueda dejar sus opiniones respecto del blog.
 * 	Asimismo, los usuarios tampoco pueden comunicarse entre ellos (compartir consejos, experiencias, organizar salidas a correr), puesto que no hay ninguna parte con la intención de generar conversaciones entre los distintos usuarios.
@@ -73,6 +76,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	Contenido audiovisual excelente.
 * 	
 * 	
+
 **Desventajas**
 * 	
 * 	
@@ -83,6 +87,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	El contenido se propaga al instante, por lo que es muy útil para organizar eventos, exponer noticias e información referidas al running, etc.
 * 	Debido a ser un medio económico, y como prácticamente todo el mundo posee una, puede alcanzar a una amplia gama de personas interesadas en el running
 * 	Al ser extremadamente portable, podemos estar informados en todo momento.
+
 **Desventajas**
 * 	No contribuye a llamar la atención de nuevas personas porque no tiene ningún aspecto visual que la respalde.
 * 	Generalmente posee una amplia gama de publicidades lo que hace tedioso escucharlas
@@ -94,6 +99,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	Brinda la capacidad de conocer gente con los mismos intereses u hobbies de uno y entablar una relación de amistad mucho más cercana que los métodos online.
 * 	Al encontrarse a la gente “cara a cara” es posible entablar conversaciones fluidas sobre este deporte y a la vez compartir consejo y otras cosas.
 * 	Generalmente se pueden comprar zapatillas, remeras, y otros accesorios que son exclusivos para estas actividades.
+
 **Desventajas**
 * 	Son eventos que no se realizan muy a menudo, por lo que hay que esperar mucha cantidad de tiempo para asistir.
 * 	Puede suceder que por algún motivo ese día que se realiza el evento no podamos asistir. A diferencia de los métodos online que son accesibles en cualquier momento.
