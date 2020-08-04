@@ -117,44 +117,47 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 # Identificación de usuarios
 ## Perfiles de usuario
 ### Usuario 1
-•	**Nombre:** Gustavo Rodriguez 
-•	**Edad:** 20 años
-•	**Dirección:** Vive en un hogar con sus padres en Rafaela
-•	**Ocupación:** estudiante de contabilidad y finanzas
-•	**Experiencia en el running:** sale a correr casualmente en su tiempo libre. Novato
-•	**Objetivo a corto plazo:** entrar en algún running team para correr durante la semana.
-•	**Objetivo a largo plazo:** ser un runner experto, obteniendo buenos tiempos en eventos.
-•	**Preguntas inmediatas:** ¿Como puedo ser parte de un running team? ¿Qué zapatillas son las mejores en precio/calidad? ¿Cómo debo prepararme para correr mi primer 10K?
-•	**Otros intereses:** ir a fiestas, pescar, hacer asados, gaming y esports.
-•	**Computadora:** Notebook marca republic of gamer, con procesador Intel core i7, 8gb de ram y GeForce GTX 1050 Ti.  Utiliza internet por cable, por lo que tiene buena conectividad. 
-•	**Experiencia con tecnología de la información:** Utiliza apps móviles para las redes sociales como Instagram, Twitter. Utiliza constantemente foros de juegos de computadora. También utiliza distintas plataformas web en su computadora para sus estudios académicos como Moodle. 
+
+* 	**Nombre:** Gustavo Rodriguez 
+* 	**Edad:** 20 años
+* 	**Dirección:** Vive en un hogar con sus padres en Rafaela
+* 	**Ocupación:** estudiante de contabilidad y finanzas
+* 	**Experiencia en el running:** sale a correr casualmente en su tiempo libre. Novato
+* 	**Objetivo a corto plazo:** entrar en algún running team para correr durante la semana.
+* 	**Objetivo a largo plazo:** ser un runner experto, obteniendo buenos tiempos en eventos.
+* 	**Preguntas inmediatas:** ¿Como puedo ser parte de un running team? ¿Qué zapatillas son las mejores en precio/calidad? ¿Cómo debo prepararme para correr mi primer 10K?
+* 	**Otros intereses:** ir a fiestas, pescar, hacer asados, gaming y esports.
+* 	**Computadora:** Notebook marca republic of gamer, con procesador Intel core i7, 8gb de ram y GeForce GTX 1050 Ti.  Utiliza internet por cable, por lo que tiene buena conectividad. 
+* 	**Experiencia con tecnología de la información:** Utiliza apps móviles para las redes sociales como Instagram, Twitter. Utiliza constantemente foros de juegos de computadora. También utiliza distintas plataformas web en su computadora para sus estudios académicos como Moodle. 
 
 ### Usuario 2
-•	**Nombre:** José Luis Sanchez 
-•	**Edad:** 42 años, casado con una médica con dos hijos de 14 y 9 años.
-•	**Dirección:** Rosario Centro
-•	**Ocupación:** Arquitecto especialista en urbanismo
-•	**Ganancia:** 90.000 pesos al mes. Su esposa gana 120.000 pesos al mes.
-•	**Experiencia en el running:** Entrena desde los 23 años, ya sea solo o en varios equipos de running. Tiene varias medallas de maratones, y sus carreras favoritas son las de aventura.
-•	**Objetivo a corto plazo: **conseguir un mejor ritmo para los 42K. 
-•	**Objetivo a largo plazo: **salir primero en una maratón de su categoría.
-•	**Preguntas inmediatas: **¿Se realizará el evento “4 Refugios” este año? ¿Cómo puedo entrenar con la pandemia? ¿Qué reloj viene con frecuencia cardíaca?
-•	**Otros intereses:** fotografía, especialista en vinos, libros, autos BMW.
-•	**Computadora:** Computadora lenovo con procesador Intel core i7 y 8GB de ram nueva. Conectividad por wifi.
-•	**Experiencia con tecnología de la información:** Utiliza mucho los grupos de Facebook para postear sus participaciones en eventos, como también maneja distintos software para la arquitectura. Contacta expertos en vino por sitios web.
+
+* 	**Nombre:** José Luis Sanchez 
+* 	**Edad:** 42 años, casado con una médica con dos hijos de 14 y 9 años.
+* 	**Dirección:** Rosario Centro
+* 	**Ocupación:** Arquitecto especialista en urbanismo
+* 	**Ganancia:** 90.000 pesos al mes. Su esposa gana 120.000 pesos al mes.
+* 	**Experiencia en el running:** Entrena desde los 23 años, ya sea solo o en varios equipos de running. Tiene varias medallas de maratones, y sus carreras favoritas son las de aventura.
+* 	**Objetivo a corto plazo: **conseguir un mejor ritmo para los 42K. 
+* 	**Objetivo a largo plazo: **salir primero en una maratón de su categoría.
+* 	**Preguntas inmediatas: **¿Se realizará el evento “4 Refugios” este año? ¿Cómo puedo entrenar con la pandemia? ¿Qué reloj viene con frecuencia cardíaca?
+* 	**Otros intereses:** fotografía, especialista en vinos, libros, autos BMW.
+* 	**Computadora:** Computadora lenovo con procesador Intel core i7 y 8GB de ram nueva. Conectividad por wifi.
+* 	**Experiencia con tecnología de la información:** Utiliza mucho los grupos de Facebook para postear sus participaciones en eventos, como también maneja distintos software para la arquitectura. Contacta expertos en vino por sitios web.
 
 ### Usuario 3
-•	**Nombre:** Giuliana Schmidt
-•	**Edad:** 28 años. Casada y sin hijos 
-•	**Dirección:** Rafaela
-•	**Ocupación:** Personal de gimnasio por la mañana, personal trainer por la tarde.
-•	**Ganancia:** 40.000 pesos al mes. Su marido gana 60.000 pesos al mes.
-•	**Experiencia en el running:** Ganadora de varias medallas de oro en su categoría. Es una runner profesional, la cual actualmente enseña y entrena a otras personas según lo aprendido a lo largo de su vida.
-•	**Objetivo a corto plazo:** Ganar una medalla de oro en una maratón.
-•	**Objetivo a largo plazo:** Ser una runner reconocida. Tener su propio gimnasio y obtener patrocinadores.
-•	**Preguntas inmediatas:** ¿Cómo puedo atraer más gente a mis entrenamientos de running? ¿Cómo viralizar mis entrenamientos y desempeños en carreras?
-•	**Otros intereses:** Danza artística, música, work and travel, edición de videos, cocinar.
-•	**Computadora:** Computadora banghó 4GB de ram, Intel Celerion. Conectividad por wifi.
-•	**Experiencia con tecnología de la información:** Tiene una cuenta de Instagram para su emprendimiento de “running team”. Utiliza mucho YouTube para ver distintos creadores de contenido, como “Paulina Cocina” o “Leonardo Mourglia”.
+
+* 	**Nombre:** Giuliana Schmidt
+* 	**Edad:** 28 años. Casada y sin hijos 
+* 	**Dirección:** Rafaela
+* 	**Ocupación:** Personal de gimnasio por la mañana, personal trainer por la tarde.
+* 	**Ganancia:** 40.000 pesos al mes. Su marido gana 60.000 pesos al mes.
+* 	**Experiencia en el running:** Ganadora de varias medallas de oro en su categoría. Es una runner profesional, la cual actualmente enseña y entrena a otras personas según lo aprendido a lo largo de su vida.
+* 	**Objetivo a corto plazo:** Ganar una medalla de oro en una maratón.
+* 	**Objetivo a largo plazo:** Ser una runner reconocida. Tener su propio gimnasio y obtener patrocinadores.
+* 	**Preguntas inmediatas:** ¿Cómo puedo atraer más gente a mis entrenamientos de running? ¿Cómo viralizar mis entrenamientos y desempeños en carreras?
+* 	**Otros intereses:** Danza artística, música, work and travel, edición de videos, cocinar.
+* 	**Computadora:** Computadora banghó 4GB de ram, Intel Celerion. Conectividad por wifi.
+* 	**Experiencia con tecnología de la información:** Tiene una cuenta de Instagram para su emprendimiento de “running team”. Utiliza mucho YouTube para ver distintos creadores de contenido, como “Paulina Cocina” o “Leonardo Mourglia”.
 
 
