@@ -1,4 +1,71 @@
+#1. REVISIÓN PREVIA
 
+##Grupo 1: todoalabola.apphb.com
+
+###Punto Positivo
+    	- Filtra los boliches por las ubicaciones, lo cual es muy importante por la zona de residencia del usuario.
+
+###Punto Negativo
+	- La opción de "Ir a perfil" de cada boliche no funciona correctamente.
+
+##Grupo 2: beautydaily.herokuapp.com
+
+###Punto Positivo
+	- La página inicial es muy atractiva y posee un buscador funcional
+
+###Punto Negativo
+	- Cuando ingresamos al apartdo "Turno" de cualquier salón se puede decir que se pierde el formato de lo que se
+	venía mostrando en pantalla.
+
+##Grupo 3: serviciosrafaela.herokuapp.com
+
+###Punto Positivo
+	- Es una pagina bastante completa, y el apartado de registro/inicio sesión funciona bien.
+
+###Punto Negativo
+	- Cuando queremos publicar un nuevo aviso y lo cancelamos, nos retorna a la página de avisos publicados, cuando
+	lo ideal es retornar a la pagina anterior que estuvimos. 
+
+##Grupo 4: smrestaurantes.herokuapp.com
+
+###Punto Positivo
+	- El apartado de usuarios está muy bien logrado.
+
+###Punto Negativo
+	- En un principio pensamos que el buscador no funcionaba cuando en realidad si lo hacía. Para nosotros lo ideal sería que
+	"auto-scrolee" a la sección de búsqueda al presionar el ENTER.
+
+##Grupo 5: tpwebcine.herokuapp.com
+
+###Punto Positivo
+	- Posee un estilo minimalista.
+
+###Punto Negativo
+	- No funciona la funcion de registrar.
+
+##Grupo 6: virtualclassroom-3.apphb.com
+	-No pudimos acceder al sitio.
+
+##Grupo 7: tp-ingenieria-web.herokuapp.com
+
+###Punto Positivo
+	- El estilo de la pagina principal es muy atractivo.
+
+###Punto Negativo
+	- El URL no hace referencia a la razon de existir de la página.
+	- Escribieron cerca con 'S'
+
+##Grupo 8: proyalquileres.herokuapp.com
+	- No pudimos acceder al sitio
+
+*RANKING DE SITIOS*
+
+	6) Grupo 5
+	5) Grupo 7
+	4) Grupo 1
+	3) Grupo 3
+	2) Grupo 2
+	1) Grupo 4 
 # 2. JUSTIFICACIÓN DEL PROYECTO
 Se trata de un sitio web que acerque al "runner" sea novicio como experto en el tema. 
 La idea es crear un sitio web donde distintos usuarios (de Rafaela o de la zona) puedan compartir sus conocimientos e ideas acerca del Running.
