@@ -43,7 +43,7 @@ Vimos, por ejemplo, que en uno de los últimos eventos hubo varias quejas puesta
 En cuanto a los entrenamientos, puede que haya muchos competidores acerca de este tema, pero no encontramos tampoco alguna página de Argentina que tenga esta idea de los filtros.
 
 # 3.ANÁLISIS COMPETITIVO
-### Competencias Online
+## Competencias Online
 
 ### **Clubdecorredores.com**
 **Ventajas**
