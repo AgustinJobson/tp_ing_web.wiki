@@ -1,3 +1,4 @@
+
 # JUSTIFICACIÓN DEL PROYECTO
 Se trata de un sitio web que acerque al "runner" sea novicio como experto en el tema. 
 La idea es crear un sitio web donde distintos usuarios (de Rafaela o de la zona) puedan compartir sus conocimientos e ideas acerca del Running.
@@ -116,6 +117,21 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 
 
 # Identificación de usuarios
+## Clases de usuario
+### Según niveles o privilegios
+**administradores**: tienen la función de agregar, editar, o eliminar cualquier contenido de la página. También podrán darles privilegios a otros usuarios, los cuales hablaremos posteriormente.
+**moderadores**: para gestionar el foro (eliminar posts ofensivos, agregar distintas areas del foro, etc.).
+**personal trainers**: agregan contenido en la parte de "Entrenamientos".
+**entrenador running team**: agregan su equipo en la parte de "Running Teams".
+
+* **running principiante aprendiz**: Es nuevo en el "mundo runner". Tiene la indumentaria adecuada para comenzar, pero no tiene ideas de entrenamientos o de carreras.
+* **running principiante comprador**: Es nuevo, pero también necesita de unas zapatillas, remeras, entre otras cosas para empezar. Le interesa más tener las mejores zapatillas en calidad/precio que una planilla de entrenamiento.
+* **running experto**: Conoce demasiado sobre carreras, indumentaria, relojes deportivos. Busca desarrollar sus conocimientos y que gente lo vea y opine.
+* **entrenador de un running team**: Es un runner dedicado a entrenar a otras personas para que ellas también lo sean. Quiere tener más personas a cargo, y que las mismas tengan un buen desempeño en carreras.
+* **exhibidor**: Es el runner que en los eventos lleva una GoPro para grabar la carrera. Quiere postear sus fotos y videos de las distintas carreras, como sus opiniones acerca de la misma.
+* **lector**: No quiere correr en eventos ni entrenar, pero le interesa informarse de las noticias del running, como de los mejores atletas actualmente.
+* **emprendedor runner**: Sabe poco de running, pero quiere ver si puede realizar un emprendimiento a base de la venta de indumentaria o relojes. 
+
 ## Perfiles de usuario
 ### Usuario 1
 
@@ -161,4 +177,15 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	**Computadora:** Computadora banghó 4GB de ram, Intel Celerion. Conectividad por wifi.
 * 	**Experiencia con tecnología de la información:** Tiene una cuenta de Instagram para su emprendimiento de “running team”. Utiliza mucho YouTube para ver distintos creadores de contenido, como “Paulina Cocina” o “Leonardo Mourglia”.
 
+# ESCENARIOS DE USO
+
+## Running principiante aprendiz
+El objetivo más importante del principiante aprendiz es buscar un entrenamiento, o bien, un equipo de corredores con el que puede entrenar diariamente.
+Primero buscará en el área de running teams, se fijará en los horarios que tienen los equipos como sus requisitos para entrar. Si encuentra alguno que le gusta, lo tratará de contactar (por teléfono o redes sociales). Si no encuentra, entonces se irá al apartado de entrenamientos. Buscará algún entrenamiento según su edad y sus objetivos. En última instancia, va a ver el foro, en el área de Preguntas Frecuentes, para aprender un poco más del tema.
+
+## Personal Trainer
+El personal trainer, una vez que es aprobado su usuario, buscará crear contenido en el área de Entrenamientos. Entrará a esta area, y como tiene permisos para agregar contenido, creará su propio entrenamiento detallado (que puede ser para 5k, 10k, etc.). También, en este apartado, podrá poner su "biografía", como para darle más jerarquía a sus entrenamientos.
+
+
+## Moderador de foro
 
