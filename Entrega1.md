@@ -138,8 +138,8 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	**Ocupación:** Arquitecto especialista en urbanismo
 * 	**Ganancia:** 90.000 pesos al mes. Su esposa gana 120.000 pesos al mes.
 * 	**Experiencia en el running:** Entrena desde los 23 años, ya sea solo o en varios equipos de running. Tiene varias medallas de maratones, y sus carreras favoritas son las de aventura.
-* 	**Objetivo a corto plazo: **conseguir un mejor ritmo para los 42K. 
-* 	**Objetivo a largo plazo: **salir primero en una maratón de su categoría.
+* 	**Objetivo a corto plazo:** conseguir un mejor ritmo para los 42K. 
+* 	**Objetivo a largo plazo:** salir primero en una maratón de su categoría.
 * 	**Preguntas inmediatas: **¿Se realizará el evento “4 Refugios” este año? ¿Cómo puedo entrenar con la pandemia? ¿Qué reloj viene con frecuencia cardíaca?
 * 	**Otros intereses:** fotografía, especialista en vinos, libros, autos BMW.
 * 	**Computadora:** Computadora lenovo con procesador Intel core i7 y 8GB de ram nueva. Conectividad por wifi.
