@@ -14,7 +14,7 @@
 * La página inicial es muy atractiva y posee un buscador funcional
 
 **Punto Negativo**
-*Cuando ingresamos al apartdo "Turno" de cualquier salón se puede decir que se pierde el formato de lo que se venía mostrando en pantalla.
+*Cuando ingresamos al apartado "Turno" de cualquier salón se puede decir que se pierde el formato de lo que se venía mostrando en pantalla.
 
 ### Grupo 3: serviciosrafaela.herokuapp.com
 
@@ -94,7 +94,7 @@ Podría ser la carga de esta manera:
 * 	Nombre Running team: Wayra
 * 	Nombre entrenadores: Jorge Torres, Hernan Crespo
 * 	Redes sociales/Contacto: @wayrateam, 3492560394
-* 	Dìa y hora de entrenamiento: Martes y Jueves 15hs
+* 	Día y hora de entrenamiento: Martes y Jueves 15hs
 * 	Lugar de entrenamiento: Ciclovìa Rafaela.
 
 Entonces, si un usuario normal quiere entrar a un running team para entrenarse, puede informarse en nuestra página.
@@ -152,7 +152,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 
 
 **Desventajas**
-* 	Muy pocas veces uno se puede identificar con los atletas que aparecen en el programa. (Entrenamientos profesionales, tienen fisioterapeutas, kinesiologos, etc.)
+* 	Muy pocas veces uno se puede identificar con los atletas que aparecen en el programa. (Entrenamientos profesionales, tienen fisioterapeutas, kinesiólogos, etc.)
 * 	Al ser un programa de TV no hay un feedback al usuario.
 * 	Tienen un horario específico, por lo que no se puede ver a cualquier momento.
 
@@ -184,7 +184,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 ## Clases de usuario
 ### Según niveles o privilegios
 * **administradores**: tienen la función de agregar, editar, o eliminar cualquier contenido de la página. También podrán darles privilegios a otros usuarios, los cuales hablaremos posteriormente.
-* **moderadores**: para gestionar el foro (eliminar posts ofensivos, agregar distintas areas del foro, etc.).
+* **moderadores**: para gestionar el foro (eliminar posts ofensivos, agregar distintas áreas del foro, etc.).
 * **personal trainers**: agregan contenido en la parte de "Entrenamientos".
 * **entrenador running team**: agregan su equipo en la parte de "Running Teams".
 
@@ -200,21 +200,21 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 ## Perfiles de usuario
 ### Usuario 1
 
-* 	**Nombre:** Gustavo Rodriguez 
+* 	**Nombre:** Gustavo Rodríguez 
 * 	**Edad:** 20 años
 * 	**Dirección:** Vive en un hogar con sus padres en Rafaela
 * 	**Ocupación:** estudiante de contabilidad y finanzas
 * 	**Experiencia en el running:** sale a correr casualmente en su tiempo libre. Novato
 * 	**Objetivo a corto plazo:** entrar en algún running team para correr durante la semana.
 * 	**Objetivo a largo plazo:** ser un runner experto, obteniendo buenos tiempos en eventos.
-* 	**Preguntas inmediatas:** ¿Como puedo ser parte de un running team? ¿Qué zapatillas son las mejores en precio/calidad? ¿Cómo debo prepararme para correr mi primer 10K?
+* 	**Preguntas inmediatas:** ¿Cómo puedo ser parte de un running team? ¿Qué zapatillas son las mejores en precio/calidad? ¿Cómo debo prepararme para correr mi primer 10K?
 * 	**Otros intereses:** ir a fiestas, pescar, hacer asados, gaming y esports.
 * 	**Computadora:** Notebook marca republic of gamer, con procesador Intel core i7, 8gb de ram y GeForce GTX 1050 Ti.  Utiliza internet por cable, por lo que tiene buena conectividad. 
 * 	**Experiencia con tecnología de la información:** Utiliza apps móviles para las redes sociales como Instagram, Twitter. Utiliza constantemente foros de juegos de computadora. También utiliza distintas plataformas web en su computadora para sus estudios académicos como Moodle. 
 
 ### Usuario 2
 
-* 	**Nombre:** José Luis Sanchez 
+* 	**Nombre:** José Luis Sánchez 
 * 	**Edad:** 42 años, casado con una médica con dos hijos de 14 y 9 años.
 * 	**Dirección:** Rosario Centro
 * 	**Ocupación:** Arquitecto especialista en urbanismo
@@ -249,8 +249,8 @@ El objetivo más importante del principiante aprendiz es buscar un entrenamiento
 Primero buscará en el área de running teams, se fijará en los horarios que tienen los equipos como sus requisitos para entrar. Si encuentra alguno que le gusta, lo tratará de contactar (por teléfono o redes sociales). Si no encuentra, entonces se irá al apartado de entrenamientos. Buscará algún entrenamiento según su edad y sus objetivos. En última instancia, va a ver el foro, en el área de Preguntas Frecuentes, para aprender un poco más del tema.
 
 ## Personal Trainer
-El personal trainer, una vez que es aprobado su usuario, buscará crear contenido en el área de Entrenamientos. Entrará a esta area, y como tiene permisos para agregar contenido, creará su propio entrenamiento detallado (que puede ser para 5k, 10k, etc.). También, en este apartado, podrá poner su "biografía", como para darle más jerarquía a sus entrenamientos.
+El personal trainer, una vez que es aprobado su usuario, buscará crear contenido en el área de Entrenamientos. Entrará a esta área, y como tiene permisos para agregar contenido, creará su propio entrenamiento detallado (que puede ser para 5k, 10k, etc.). También, en este apartado, podrá poner su "biografía", como para darle más jerarquía a sus entrenamientos.
 
 
 ## Moderador de foro
-
+La principal razón por la que es necesaria la existencia de un moderador es con el objetivo de regular a los usuarios y que estos se comporten según las reglas establecidas. Quienes rompan estas reglas serán advertidos y luego sancionados por incumplir dichas normativas. En el sitio, el moderador tendrá la labor de supervisar el comportamiento de los usuarios, por lo que deberá ingresar a los perfiles de cada usuario y evaluar todo su accionar. En el caso de haber realizado algun post ofensivo o comentario fuera de lugar, el moderador tendrá la potestad de advertir o sancionar según le parezca
