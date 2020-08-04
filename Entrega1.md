@@ -156,7 +156,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	Al ser un programa de TV no hay un feedback al usuario.
 * 	Tienen un horario específico, por lo que no se puede ver a cualquier momento.
 
-### Radio
+### Radio (Programas de radio como Factorruning)
 **Ventajas**
 * 	El contenido se propaga al instante, por lo que es muy útil para organizar eventos, exponer noticias e información referidas al running, etc.
 * 	Debido a ser un medio económico, y como prácticamente todo el mundo posee una, puede alcanzar a una amplia gama de personas interesadas en el running
