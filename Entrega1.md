@@ -56,12 +56,12 @@
 * No pudimos acceder al sitio
 
 **RANKING DE SITIOS**
-* 6) Grupo 5
-* 5) Grupo 7
-* 4) Grupo 1
-* 3) Grupo 3
-* 2) Grupo 2
-* 1) Grupo 4 
+* 6to: Grupo 5
+* 5to: Grupo 7
+* 4to: Grupo 1
+* 3ro: Grupo 3
+* 2do: Grupo 2
+* 1ro: Grupo 4 
 
 # 2. JUSTIFICACIÓN DEL PROYECTO
 Se trata de un sitio web que acerque al "runner" sea novicio como experto en el tema. 
