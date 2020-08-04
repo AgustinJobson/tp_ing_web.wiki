@@ -36,6 +36,111 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 # ANÁLISIS COMPETITIVO
 ### Competencias Online
 
-Clubdecorredores.com
+### **Clubdecorredores.com**
+**Ventajas**
+* 	Abarcan muchas áreas, tales como un blog de noticias, tiendas, carreras, shop y Running teams en Rosario.
+* 	Tienen mucho contenido sobre las carreras en general.
+* 	Muy buena calidad en los contenidos audiovisuales, tales como videos, fotos, etc.
+**Desventajas**
+* 	Está todo bastante desordenado, si bien el contenido visual es muy bueno, cuando entras a la página no es muy “amigable”.
+* 	Hay demasiadas publicidades, que impiden ver el contenido que uno busca (como puede ser saber que carreras hay, cuando van a empezar a organizar eventos, etc.)
+* 	El usuario no se siente identificado con la página. El usuario no interactúa realmente con nada (salvo en la parte del shop). No se puede dejar opiniones o postear algo dentro de la página.
+
+### **123acorrer.com.es**
+**Ventajas**
+* 	Posee un buscador de carreras, lo cual es algo muy bueno para aquellos interesados en la competición o en correr maratones.
+* 	También destina una parte del home para mostrar en pantalla aquellas carreras que se encuentran más próximas.
+* 	Brinda distintos planes de entrenamiento dependiendo si es “tu primer carrera”, “media maratón“, “maratón completa”, entre otras.
+**Desventajas**
+* 	Ni bien ingresamos a la página podemos encontrar una amplia gama de cosas como las carreras mas cercanas, los tweets escritos por la propia página, noticias, planes de entrenamiento, entre otras cosas, por lo que se puede decir que hay una “sobrecarga de información” hacia los usuarios en la página principal.
+* 	Tampoco cuenta con un espacio donde los usuarios puedan compartir opiniones, experiencias, consejos, etc.
+* 	Posee bastantes publicidades, lo que de alguna manera hacen la experiencia al usuario menos placentera.
+
+### **practicarunning.com**
+**Ventajas**
+* 	Además de poseer noticias relacionadas al running, también abarca otros ámbitos importantes como la salud, la nutrición, la motivación, entre otras.
+* 	Posee un apartado de consejos que es de mucha utilidad tanto para corredores experimentados como para gente que recién está iniciando en el ámbito del running
+* 	Posee distintos planes de entrenamiento dependiendo de los kilómetros que uno esté dispuesto a correr. El rango varía entre los 5 km hasta los 42 km.
+**Desventajas**
+* 	Si bien podemos encontrar la información de contacto, no hay un apartado diseñado especialmente para que un usuario pueda dejar sus opiniones respecto del blog.
+* 	Asimismo, los usuarios tampoco pueden comunicarse entre ellos (compartir consejos, experiencias, organizar salidas a correr), puesto que no hay ninguna parte con la intención de generar conversaciones entre los distintos usuarios.
+* 	Al igual que sucede con el primer caso, ni bien ingresamos a la página, podemos encontrar una serie de noticias esparcidas por todo el home, lo cual da la impresión de estar desordenado y no es muy agradable a la vista.
+
+
+## Competencias Offline
+### Televisión (Canales como ESPN Run)
+**Ventajas**
+* 	Contenido audiovisual excelente.
+* 	
+* 	
+**Desventajas**
+* 	
+* 	
+* 	
+
+### Radio
+**Ventajas**
+* 	El contenido se propaga al instante, por lo que es muy útil para organizar eventos, exponer noticias e información referidas al running, etc.
+* 	Debido a ser un medio económico, y como prácticamente todo el mundo posee una, puede alcanzar a una amplia gama de personas interesadas en el running
+* 	Al ser extremadamente portable, podemos estar informados en todo momento.
+**Desventajas**
+* 	No contribuye a llamar la atención de nuevas personas porque no tiene ningún aspecto visual que la respalde.
+* 	Generalmente posee una amplia gama de publicidades lo que hace tedioso escucharlas
+* 	La comunicación es unidireccional, lo que quiere decir que todos los individuos interesados en el running no se pueden comunicar entre sí, ni con el locutor de la radio.
+
+
+### Eventos destinados al Running
+**Ventajas**
+* 	Brinda la capacidad de conocer gente con los mismos intereses u hobbies de uno y entablar una relación de amistad mucho más cercana que los métodos online.
+* 	Al encontrarse a la gente “cara a cara” es posible entablar conversaciones fluidas sobre este deporte y a la vez compartir consejo y otras cosas.
+* 	Generalmente se pueden comprar zapatillas, remeras, y otros accesorios que son exclusivos para estas actividades.
+**Desventajas**
+* 	Son eventos que no se realizan muy a menudo, por lo que hay que esperar mucha cantidad de tiempo para asistir.
+* 	Puede suceder que por algún motivo ese día que se realiza el evento no podamos asistir. A diferencia de los métodos online que son accesibles en cualquier momento.
+* 	Al ser eventos al aire libre, uno de los riesgos es la suspensión por un determinado motivo.
+
+
+# Identificación de usuarios
+## Perfiles de usuario
+### Usuario 1
+•	**Nombre:** Gustavo Rodriguez 
+•	**Edad:** 20 años
+•	**Dirección:** Vive en un hogar con sus padres en Rafaela
+•	**Ocupación:** estudiante de contabilidad y finanzas
+•	**Experiencia en el running:** sale a correr casualmente en su tiempo libre. Novato
+•	**Objetivo a corto plazo:** entrar en algún running team para correr durante la semana.
+•	**Objetivo a largo plazo:** ser un runner experto, obteniendo buenos tiempos en eventos.
+•	**Preguntas inmediatas:** ¿Como puedo ser parte de un running team? ¿Qué zapatillas son las mejores en precio/calidad? ¿Cómo debo prepararme para correr mi primer 10K?
+•	**Otros intereses:** ir a fiestas, pescar, hacer asados, gaming y esports.
+•	**Computadora:** Notebook marca republic of gamer, con procesador Intel core i7, 8gb de ram y GeForce GTX 1050 Ti.  Utiliza internet por cable, por lo que tiene buena conectividad. 
+•	**Experiencia con tecnología de la información:** Utiliza apps móviles para las redes sociales como Instagram, Twitter. Utiliza constantemente foros de juegos de computadora. También utiliza distintas plataformas web en su computadora para sus estudios académicos como Moodle. 
+
+### Usuario 2
+•	**Nombre:** José Luis Sanchez 
+•	**Edad:** 42 años, casado con una médica con dos hijos de 14 y 9 años.
+•	**Dirección:** Rosario Centro
+•	**Ocupación:** Arquitecto especialista en urbanismo
+•	**Ganancia:** 90.000 pesos al mes. Su esposa gana 120.000 pesos al mes.
+•	**Experiencia en el running:** Entrena desde los 23 años, ya sea solo o en varios equipos de running. Tiene varias medallas de maratones, y sus carreras favoritas son las de aventura.
+•	**Objetivo a corto plazo: **conseguir un mejor ritmo para los 42K. 
+•	**Objetivo a largo plazo: **salir primero en una maratón de su categoría.
+•	**Preguntas inmediatas: **¿Se realizará el evento “4 Refugios” este año? ¿Cómo puedo entrenar con la pandemia? ¿Qué reloj viene con frecuencia cardíaca?
+•	**Otros intereses:** fotografía, especialista en vinos, libros, autos BMW.
+•	**Computadora:** Computadora lenovo con procesador Intel core i7 y 8GB de ram nueva. Conectividad por wifi.
+•	**Experiencia con tecnología de la información:** Utiliza mucho los grupos de Facebook para postear sus participaciones en eventos, como también maneja distintos software para la arquitectura. Contacta expertos en vino por sitios web.
+
+### Usuario 3
+•	**Nombre:** Giuliana Schmidt
+•	**Edad:** 28 años. Casada y sin hijos 
+•	**Dirección:** Rafaela
+•	**Ocupación:** Personal de gimnasio por la mañana, personal trainer por la tarde.
+•	**Ganancia:** 40.000 pesos al mes. Su marido gana 60.000 pesos al mes.
+•	**Experiencia en el running:** Ganadora de varias medallas de oro en su categoría. Es una runner profesional, la cual actualmente enseña y entrena a otras personas según lo aprendido a lo largo de su vida.
+•	**Objetivo a corto plazo:** Ganar una medalla de oro en una maratón.
+•	**Objetivo a largo plazo:** Ser una runner reconocida. Tener su propio gimnasio y obtener patrocinadores.
+•	**Preguntas inmediatas:** ¿Cómo puedo atraer más gente a mis entrenamientos de running? ¿Cómo viralizar mis entrenamientos y desempeños en carreras?
+•	**Otros intereses:** Danza artística, música, work and travel, edición de videos, cocinar.
+•	**Computadora:** Computadora banghó 4GB de ram, Intel Celerion. Conectividad por wifi.
+•	**Experiencia con tecnología de la información:** Tiene una cuenta de Instagram para su emprendimiento de “running team”. Utiliza mucho YouTube para ver distintos creadores de contenido, como “Paulina Cocina” o “Leonardo Mourglia”.
 
 
