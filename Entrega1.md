@@ -119,11 +119,12 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 # Identificación de usuarios
 ## Clases de usuario
 ### Según niveles o privilegios
-**administradores**: tienen la función de agregar, editar, o eliminar cualquier contenido de la página. También podrán darles privilegios a otros usuarios, los cuales hablaremos posteriormente.
-**moderadores**: para gestionar el foro (eliminar posts ofensivos, agregar distintas areas del foro, etc.).
-**personal trainers**: agregan contenido en la parte de "Entrenamientos".
-**entrenador running team**: agregan su equipo en la parte de "Running Teams".
+* **administradores**: tienen la función de agregar, editar, o eliminar cualquier contenido de la página. También podrán darles privilegios a otros usuarios, los cuales hablaremos posteriormente.
+* **moderadores**: para gestionar el foro (eliminar posts ofensivos, agregar distintas areas del foro, etc.).
+* **personal trainers**: agregan contenido en la parte de "Entrenamientos".
+* **entrenador running team**: agregan su equipo en la parte de "Running Teams".
 
+### Según uso de la página
 * **running principiante aprendiz**: Es nuevo en el "mundo runner". Tiene la indumentaria adecuada para comenzar, pero no tiene ideas de entrenamientos o de carreras.
 * **running principiante comprador**: Es nuevo, pero también necesita de unas zapatillas, remeras, entre otras cosas para empezar. Le interesa más tener las mejores zapatillas en calidad/precio que una planilla de entrenamiento.
 * **running experto**: Conoce demasiado sobre carreras, indumentaria, relojes deportivos. Busca desarrollar sus conocimientos y que gente lo vea y opine.
