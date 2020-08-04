@@ -1,5 +1,5 @@
 
-# JUSTIFICACIÓN DEL PROYECTO
+# 2. JUSTIFICACIÓN DEL PROYECTO
 Se trata de un sitio web que acerque al "runner" sea novicio como experto en el tema. 
 La idea es crear un sitio web donde distintos usuarios (de Rafaela o de la zona) puedan compartir sus conocimientos e ideas acerca del Running.
 Consideramos tres áreas dentro de la página
@@ -42,7 +42,7 @@ Vimos, por ejemplo, que en uno de los últimos eventos hubo varias quejas puesta
 
 En cuanto a los entrenamientos, puede que haya muchos competidores acerca de este tema, pero no encontramos tampoco alguna página de Argentina que tenga esta idea de los filtros.
 
-# ANÁLISIS COMPETITIVO
+# 3.ANÁLISIS COMPETITIVO
 ### Competencias Online
 
 ### **Clubdecorredores.com**
@@ -116,7 +116,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	Al ser eventos al aire libre, uno de los riesgos es la suspensión por un determinado motivo.
 
 
-# Identificación de usuarios
+# 4. IDENTIFICACIÓN DE USUARIOS
 ## Clases de usuario
 ### Según niveles o privilegios
 * **administradores**: tienen la función de agregar, editar, o eliminar cualquier contenido de la página. También podrán darles privilegios a otros usuarios, los cuales hablaremos posteriormente.
@@ -178,7 +178,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	**Computadora:** Computadora banghó 4GB de ram, Intel Celerion. Conectividad por wifi.
 * 	**Experiencia con tecnología de la información:** Tiene una cuenta de Instagram para su emprendimiento de “running team”. Utiliza mucho YouTube para ver distintos creadores de contenido, como “Paulina Cocina” o “Leonardo Mourglia”.
 
-# ESCENARIOS DE USO
+# 5.ESCENARIOS DE USO
 
 ## Running principiante aprendiz
 El objetivo más importante del principiante aprendiz es buscar un entrenamiento, o bien, un equipo de corredores con el que puede entrenar diariamente.
