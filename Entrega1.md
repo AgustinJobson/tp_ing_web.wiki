@@ -81,7 +81,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 ## Competencias Offline
 ### Televisión (Canales como ESPN Run)
 **Ventajas**
-* Contenido audiovisual excelente
+*       Contenido audiovisual excelente
 
 **Desventajas**
 * 	Muy pocas veces uno se puede identificar con los atletas que aparecen en el programa. (Entrenamientos profesionales, tienen fisioterapeutas, kinesiologos, etc.)
