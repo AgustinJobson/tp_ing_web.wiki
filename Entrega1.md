@@ -3,7 +3,7 @@ Se trata de un sitio web que acerque al "runner" sea novicio como experto en el 
 La idea es crear un sitio web donde distintos usuarios (de Rafaela o de la zona) puedan compartir sus conocimientos e ideas acerca del Running.
 Consideramos tres áreas dentro de la página
 
-** 1.Foro Running**
+**1. Foro Running**
 
 Este foro estaría moderado por usuarios calificados. Estas discusiones pueden tener distintas áreas, como:
 
