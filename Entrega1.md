@@ -120,7 +120,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	Hay demasiadas publicidades, que impiden ver el contenido que uno busca (como puede ser saber que carreras hay, cuando van a empezar a organizar eventos, etc.)
 * 	El usuario no se siente identificado con la página. El usuario no interactúa realmente con nada (salvo en la parte del shop). No se puede dejar opiniones o postear algo dentro de la página.
 
-### **123acorrer.com.es**
+### **www.123acorrer.es/**
 **Ventajas**
 * 	Posee un buscador de carreras, lo cual es algo muy bueno para aquellos interesados en la competición o en correr maratones.
 * 	También destina una parte del home para mostrar en pantalla aquellas carreras que se encuentran más próximas.
@@ -142,6 +142,16 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	Asimismo, los usuarios tampoco pueden comunicarse entre ellos (compartir consejos, experiencias, organizar salidas a correr), puesto que no hay ninguna parte con la intención de generar conversaciones entre los distintos usuarios.
 * 	Al igual que sucede con el primer caso, ni bien ingresamos a la página, podemos encontrar una serie de noticias esparcidas por todo el home, lo cual da la impresión de estar desordenado y no es muy agradable a la vista.
 
+### Facebook (específicamente grupos de facebook como "Amor al Running")
+**Ventajas**
+* Tienen muchísimos miembros, por lo que es un grupo realmente activo, con varias publicaciones por día.
+* Tiene bastante contenido audiovisual, de gente común entrenando en varios lugares.
+* Los posts de consejos y recomendaciones reciben mucho feedback, y los comentarios son siempre positivos, por lo que se puede ver que la moderación está haciendo un buen trabajo.
+
+**Desventajas**
+* Se puede perder el interés rápidamente ya que el 90% del contenido que se puede ver es de gente posteando sus entrenamientos.
+* No hay áreas ni espacios distintos, solamente se divide por publicaciones y publicaciones con multimedia. Si alguien quiere ver algo específico en este grupo (por ejemplo algún consejo de zapatillas) puede solamente utilizar el buscador de publicaciones, lo que se hace bastante tedioso.
+* Mucha gente sube videos de ejercicios o entrenamientos, y no se tiene ningún control de estos. 
 
 ## Competencias Offline
 ### Televisión (Canales como ESPN Run)
@@ -184,9 +194,10 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 ## Clases de usuario
 ### Según niveles o privilegios
 * **administradores**: tienen la función de agregar, editar, o eliminar cualquier contenido de la página. También podrán darles privilegios a otros usuarios, los cuales hablaremos posteriormente.
-* **moderadores**: para gestionar el foro (eliminar posts ofensivos, agregar distintas áreas del foro, etc.).
+* **moderadores**: para gestionar el foro (eliminar posts ofensivos, agregar distintas áreas del foro, etc.). También pueden agregar eventos que ya se han realizado o eventos que se realizarán posteriormente.
 * **personal trainers**: agregan contenido en la parte de "Entrenamientos".
 * **entrenador running team**: agregan su equipo en la parte de "Running Teams".
+* **usuario normal**: puede hacer uso del foro, para publicar o comentar publicaciones. También tienen la posibilidad de calificar los distintos eventos publicados en la página.
 
 ### Según uso de la página
 * **running principiante aprendiz**: Es nuevo en el "mundo runner". Tiene la indumentaria adecuada para comenzar, pero no tiene ideas de entrenamientos o de carreras.
@@ -209,7 +220,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	**Objetivo a largo plazo:** ser un runner experto, obteniendo buenos tiempos en eventos.
 * 	**Preguntas inmediatas:** ¿Cómo puedo ser parte de un running team? ¿Qué zapatillas son las mejores en precio/calidad? ¿Cómo debo prepararme para correr mi primer 10K?
 * 	**Otros intereses:** ir a fiestas, pescar, hacer asados, gaming y esports.
-* 	**Computadora:** Notebook marca republic of gamer, con procesador Intel core i7, 8gb de ram y GeForce GTX 1050 Ti.  Utiliza internet por cable, por lo que tiene buena conectividad. 
+* 	**Medio el cual usará el sitio:** Notebook marca republic of gamer y celular iPhone nuevo. Utiliza internet por cable y buena cantidad de datos móviles, por lo que tiene buena conectividad. 
 * 	**Experiencia con tecnología de la información:** Utiliza apps móviles para las redes sociales como Instagram, Twitter. Utiliza constantemente foros de juegos de computadora. También utiliza distintas plataformas web en su computadora para sus estudios académicos como Moodle. 
 
 ### Usuario 2
@@ -224,7 +235,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	**Objetivo a largo plazo:** salir primero en una maratón de su categoría.
 * 	**Preguntas inmediatas: **¿Se realizará el evento “4 Refugios” este año? ¿Cómo puedo entrenar con la pandemia? ¿Qué reloj viene con frecuencia cardíaca?
 * 	**Otros intereses:** fotografía, especialista en vinos, libros, autos BMW.
-* 	**Computadora:** Computadora lenovo con procesador Intel core i7 y 8GB de ram nueva. Conectividad por wifi.
+* 	**Medio por el cual usara el sitio:** Computadora lenovo nueva y celular motorola. Conectividad por wifi y datos móviles. 
 * 	**Experiencia con tecnología de la información:** Utiliza mucho los grupos de Facebook para postear sus participaciones en eventos, como también maneja distintos software para la arquitectura. Contacta expertos en vino por sitios web.
 
 ### Usuario 3
@@ -239,7 +250,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	**Objetivo a largo plazo:** Ser una runner reconocida. Tener su propio gimnasio y obtener patrocinadores.
 * 	**Preguntas inmediatas:** ¿Cómo puedo atraer más gente a mis entrenamientos de running? ¿Cómo viralizar mis entrenamientos y desempeños en carreras?
 * 	**Otros intereses:** Danza artística, música, work and travel, edición de videos, cocinar.
-* 	**Computadora:** Computadora banghó 4GB de ram, Intel Celerion. Conectividad por wifi.
+* 	**Computadora:** Celular Samsung. Conectividad por wifi y datos móviles.
 * 	**Experiencia con tecnología de la información:** Tiene una cuenta de Instagram para su emprendimiento de “running team”. Utiliza mucho YouTube para ver distintos creadores de contenido, como “Paulina Cocina” o “Leonardo Mourglia”.
 
 # 5.ESCENARIOS DE USO
@@ -249,8 +260,12 @@ El objetivo más importante del principiante aprendiz es buscar un entrenamiento
 Primero buscará en el área de running teams, se fijará en los horarios que tienen los equipos como sus requisitos para entrar. Si encuentra alguno que le gusta, lo tratará de contactar (por teléfono o redes sociales). Si no encuentra, entonces se irá al apartado de entrenamientos. Buscará algún entrenamiento según su edad y sus objetivos. En última instancia, va a ver el foro, en el área de Preguntas Frecuentes, para aprender un poco más del tema.
 
 ## Personal Trainer
-El personal trainer, una vez que es aprobado su usuario, buscará crear contenido en el área de Entrenamientos. Entrará a esta área, y como tiene permisos para agregar contenido, creará su propio entrenamiento detallado (que puede ser para 5k, 10k, etc.). También, en este apartado, podrá poner su "biografía", como para darle más jerarquía a sus entrenamientos.
+El personal trainer, una vez que es aprobado su usuario, buscará crear contenido en el área de Entrenamientos. Entrará a esta área, y como tiene permisos para agregar contenido, creará su propio entrenamiento detallado (que puede ser para 5k, 10k, etc.). También, en este apartado, podrá poner su "biografía", como para darle más jerarquía a sus entrenamientos. Si desea recomendar o calificar algún evento, su comentario tendría prioridad y será más visible que los de un usuario normal.
 
+## Entrenador de grupo
+El entrenador de grupo, una vez que es aprobado su usuario, buscará añadir su running team en el área de "Running Teams". Su usuario estará
 
 ## Moderador de foro
-La principal razón por la que es necesaria la existencia de un moderador es con el objetivo de regular a los usuarios y que estos se comporten según las reglas establecidas. Quienes rompan estas reglas serán advertidos y luego sancionados por incumplir dichas normativas. En el sitio, el moderador tendrá la labor de supervisar el comportamiento de los usuarios, por lo que deberá ingresar a los perfiles de cada usuario y evaluar todo su accionar. En el caso de haber realizado algun post ofensivo o comentario fuera de lugar, el moderador tendrá la potestad de advertir o sancionar según le parezca
+La principal razón por la que es necesaria la existencia de un moderador es con el objetivo de regular a los usuarios y que estos se comporten según las reglas establecidas. Quienes rompan estas reglas serán advertidos y luego sancionados por incumplir dichas normativas. En el sitio, el moderador tendrá la labor de supervisar el comportamiento de los usuarios, por lo que deberá ingresar a los perfiles de cada usuario y evaluar todo su accionar. En el caso de haber realizado algun post ofensivo o comentario fuera de lugar, el moderador tendrá la potestad de advertir o sancionar según le parezca.
+
+
