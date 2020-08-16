@@ -1,8 +1,4 @@
-# Indice
-[REVISIÓN PREVIA](#REVISIÓN PREVIA)<a name = REVISIÓN PREVIA/>
-
-
-# <id REVISIÓN PREVIA>1. REVISIÓN PREVIA
+# 1. REVISIÓN PREVIA
 
 ### Grupo 1: todoalabola.apphb.com
 
