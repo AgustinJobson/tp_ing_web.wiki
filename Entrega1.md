@@ -1,5 +1,5 @@
 # Indice
-[Revision](#Revision)<a name = ranking/>
+[Revision](#Revision)<a name = Revi/>
 
 
 # <class Revi>1. REVISIÓN PREVIA
