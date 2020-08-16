@@ -1,5 +1,5 @@
 # Indice
-[Revision](#Revision)<a name = Revi/>
+[Revision](#Revision)<a name = ranking/>
 
 
 # <class Revi>1. REVISIÓN PREVIA
@@ -59,7 +59,7 @@
 ### Grupo 8: proyalquileres.herokuapp.com
 * No pudimos acceder al sitio
 
-**RANKING DE SITIOS**
+**<id ranking>RANKING DE SITIOS**
 * 6to: Grupo 5
 * 5to: Grupo 7
 * 4to: Grupo 1
