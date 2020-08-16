@@ -195,9 +195,8 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 ### Según niveles o privilegios
 * **administradores**: tienen la función de agregar, editar, o eliminar cualquier contenido de la página. También podrán darles privilegios a otros usuarios, los cuales hablaremos posteriormente.
 * **moderadores**: para gestionar el foro (eliminar posts ofensivos, agregar distintas áreas del foro, etc.). También pueden agregar eventos que ya se han realizado o eventos que se realizarán posteriormente.
-* **personal trainers**: agregan contenido en la parte de "Entrenamientos".
-* **entrenador running team**: agregan su equipo en la parte de "Running Teams".
-* **usuario normal**: puede hacer uso del foro, para publicar o comentar publicaciones. También tienen la posibilidad de calificar los distintos eventos publicados en la página.
+* **entrenador**: agregan contenido en la parte de "Entrenamientos" y agregan su equipo en la parte de "Running Teams".
+* **usuario normal**: puede hacer uso del foro, para publicar o comentar publicaciones. También tienen la posibilidad de calificar los distintos eventos publicados en la página. Pueden ver los apartados de Entrenamientos y Running Teams.
 
 ### Según uso de la página
 * **running principiante aprendiz**: Es nuevo en el "mundo runner". Tiene la indumentaria adecuada para comenzar, pero no tiene ideas de entrenamientos o de carreras.
@@ -266,6 +265,6 @@ El entrenador, una vez que es aprobado su usuario,  manipulará dos áreas de la
 
 
 ## Moderador de foro
-La principal razón por la que es necesaria la existencia de un moderador es con el objetivo de regular a los usuarios y que estos se comporten según las reglas establecidas. Quienes rompan estas reglas serán advertidos y luego sancionados por incumplir dichas normativas. En el sitio, el moderador tendrá la labor de supervisar el comportamiento de los usuarios, por lo que deberá ingresar a los perfiles de cada usuario y evaluar todo su accionar. En el caso de haber realizado algun post ofensivo o comentario fuera de lugar, el moderador tendrá la potestad de advertir o sancionar según le parezca.
+La principal razón por la que es necesaria la existencia de un moderador es con el objetivo de regular a los usuarios y que estos se comporten según las reglas establecidas. Quienes rompan estas reglas serán advertidos y luego sancionados por incumplir dichas normativas. En el sitio, el moderador tendrá la labor de supervisar el comportamiento de los usuarios, por lo que deberá ingresar a los perfiles de cada usuario y evaluar todo su accionar. En el caso de haber realizado algún post ofensivo o comentario fuera de lugar, el moderador tendrá la potestad de advertir o sancionar según le parezca.
 
 
