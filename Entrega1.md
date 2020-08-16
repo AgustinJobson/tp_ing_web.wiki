@@ -1,8 +1,8 @@
 # Indice
-[Revision](#Revision)<a name = Revision/>
+[REVISIÓN PREVIA](#REVISIÓN PREVIA)<a name = REVISIÓN PREVIA/>
 
 
-# <id #Revision>1. REVISIÓN PREVIA
+# <id REVISIÓN PREVIA>1. REVISIÓN PREVIA
 
 ### Grupo 1: todoalabola.apphb.com
 
