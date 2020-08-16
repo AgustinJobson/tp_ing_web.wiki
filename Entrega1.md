@@ -1,7 +1,3 @@
-# Índice
-- [Revisión Previa](#1.%20REVISIÓN%20PREVIA/)
-- [Ranking](#RANKING%20DE%20SITIOS/)<a class = ranking>
-
 # 1. REVISIÓN PREVIA
 
 ### Grupo 1: todoalabola.apphb.com
@@ -59,7 +55,7 @@
 ### Grupo 8: proyalquileres.herokuapp.com
 * No pudimos acceder al sitio
 
-**<class ranking> RANKING DE SITIOS**
+**RANKING DE SITIOS**
 * 6to: Grupo 5
 * 5to: Grupo 7
 * 4to: Grupo 1
