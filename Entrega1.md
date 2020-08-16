@@ -1,5 +1,6 @@
 # Índice
 - [Revisión Previa](#REVISIÓN%20PREVIA)
+- [Ranking](#RANKING%20DE%20SITIOS)
 
 # 1. REVISIÓN PREVIA
 
@@ -58,7 +59,7 @@
 ### Grupo 8: proyalquileres.herokuapp.com
 * No pudimos acceder al sitio
 
-**<id ranking>RANKING DE SITIOS**
+** RANKING DE SITIOS**
 * 6to: Grupo 5
 * 5to: Grupo 7
 * 4to: Grupo 1
