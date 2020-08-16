@@ -82,6 +82,8 @@ Este foro estaría moderado por usuarios calificados. Estas discusiones pueden t
 
 Los usuarios calificarían del 1 al 5 estos eventos, y podrían poner opiniones/detalles acerca de la misma, como también imágenes. En este apartado también se podría poner un calendario, donde nos indica los próximos eventos running. Pensamos también, que haciendo clic a estos eventos nos indicaría detalles como valor, requisitos, contacto, tipos de carrera (10k, 5k, maratón, etc.)
 
+No se garantiza la exactitud de la información contenida de los eventos deportivos que se recogen en el Sitio Web y, por consiguiente, no asume responsabilidad alguna sobre su posible falta de exactitud.
+
 **3. Entrenamientos semanales y Running Team’s**
 
 Dentro de este apartado lo pensamos como que un usuario va seleccionando que quiere. 
