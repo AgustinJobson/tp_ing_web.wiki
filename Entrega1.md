@@ -88,6 +88,8 @@ Dentro de este apartado lo pensamos como que un usuario va seleccionando que qui
 
 Ejemplo: usuario1 quiere terminar los 10k en menos de 50 minutos, y tiene 2 meses para entrenar hasta el próximo evento. Un usuario calificado carga un entrenamiento según esas indicaciones, por lo que el usuario, con nuestra página y utilizando algún tipo de filtro, podrá ver el entrenamiento.
 
+Con el objetivo de controlar que usuarios no especializados posteen entrenamientos o cualquier tipo de actividad que pueda resultar dañina para la salud de los demas usuarios, se verificará el titulo o cualquier certificado del entrenador, con el fin de corrobar que realmente está capacitado para la confección de rutinas de entrenamiento. Además, en el area de entrenamientos, se le notificará a los usuarios que es conveniente la realización de una serie de chequeos medicos antes de realizar cualquier rutina, con el fin de cuidar su salud. 
+
 Otra de las ideas que nos surgió en este apartado es que también el usuario calificado pueda cargar los datos de su "Running team". Un running team son distintos runners que se juntan a entrenar comandados por uno o más entrenadores. 
 
 Podría ser la carga de esta manera:
