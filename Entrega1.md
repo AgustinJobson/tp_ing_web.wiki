@@ -259,11 +259,11 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 El objetivo más importante del principiante aprendiz es buscar un entrenamiento, o bien, un equipo de corredores con el que puede entrenar diariamente.
 Primero buscará en el área de running teams, se fijará en los horarios que tienen los equipos como sus requisitos para entrar. Si encuentra alguno que le gusta, lo tratará de contactar (por teléfono o redes sociales). Si no encuentra, entonces se irá al apartado de entrenamientos. Buscará algún entrenamiento según su edad y sus objetivos. En última instancia, va a ver el foro, en el área de Preguntas Frecuentes, para aprender un poco más del tema.
 
-## Personal Trainer
-El personal trainer, una vez que es aprobado su usuario, buscará crear contenido en el área de Entrenamientos. Entrará a esta área, y como tiene permisos para agregar contenido, creará su propio entrenamiento detallado (que puede ser para 5k, 10k, etc.). También, en este apartado, podrá poner su "biografía", como para darle más jerarquía a sus entrenamientos. Si desea recomendar o calificar algún evento, su comentario tendría prioridad y será más visible que los de un usuario normal.
+## Entrenador
+El entrenador, una vez que es aprobado su usuario,  manipulará dos áreas de la página:
+* Buscará crear contenido en el área de Entrenamientos. Entrará a esta área, y como tiene permisos para agregar contenido, creará su propio entrenamiento detallado (que puede ser para 5k, 10k, etc.). También, en este apartado, podrá poner su "biografía", como para darle más jerarquía a sus entrenamientos. Si desea recomendar o calificar algún evento, su comentario tendría prioridad y será más visible que los de un usuario normal. 
+* El entrenador también buscará añadir su running team en el área de "Running Teams". Creará un nuevo "Running Team", el cual detallará todos los datos tales como horarios, contacto, costo. 
 
-## Entrenador de grupo
-El entrenador de grupo, una vez que es aprobado su usuario, buscará añadir su running team en el área de "Running Teams". Su usuario estará
 
 ## Moderador de foro
 La principal razón por la que es necesaria la existencia de un moderador es con el objetivo de regular a los usuarios y que estos se comporten según las reglas establecidas. Quienes rompan estas reglas serán advertidos y luego sancionados por incumplir dichas normativas. En el sitio, el moderador tendrá la labor de supervisar el comportamiento de los usuarios, por lo que deberá ingresar a los perfiles de cada usuario y evaluar todo su accionar. En el caso de haber realizado algun post ofensivo o comentario fuera de lugar, el moderador tendrá la potestad de advertir o sancionar según le parezca.
