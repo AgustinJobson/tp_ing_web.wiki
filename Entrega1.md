@@ -2,7 +2,7 @@
 [Revision](#Revision)<a name = Revision/>
 
 
-# <class #Revision>1. REVISIÓN PREVIA
+# <id #Revision>1. REVISIÓN PREVIA
 
 ### Grupo 1: todoalabola.apphb.com
 
