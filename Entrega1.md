@@ -1,8 +1,8 @@
 # Indice
-[Analisis Competitivo](#análisis-competitivo)
+[Revision](#Revision)<a name = Revi>
 
 
-# 1. REVISIÓN PREVIA
+# <class Revi>1. REVISIÓN PREVIA
 
 ### Grupo 1: todoalabola.apphb.com
 
