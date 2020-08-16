@@ -1,6 +1,6 @@
 # Índice
-- [Revisión Previa](#1.%20REVISIÓN%20PREVIA)
-- [Ranking](##RANKING%20DE%20SITIOS)
+- [Revisión Previa](#1.%20REVISIÓN%20PREVIA/)
+- [Ranking](#RANKING%20DE%20SITIOS/)
 
 # 1. REVISIÓN PREVIA
 
