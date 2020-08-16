@@ -1,3 +1,7 @@
+# Indice
+[here](#revisión-previa)
+
+
 # 1. REVISIÓN PREVIA
 
 ### Grupo 1: todoalabola.apphb.com
@@ -109,7 +113,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 # 3.ANÁLISIS COMPETITIVO
 ## Competencias Online
 
-### **Clubdecorredores.com**
+### **www.clubdecorredores.com**
 **Ventajas**
 * 	Abarcan muchas áreas, tales como un blog de noticias, tiendas, carreras, shop y Running teams en Rosario.
 * 	Tienen mucho contenido sobre las carreras en general.
@@ -131,7 +135,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 * 	Tampoco cuenta con un espacio donde los usuarios puedan compartir opiniones, experiencias, consejos, etc.
 * 	Posee bastantes publicidades, lo que de alguna manera hacen la experiencia al usuario menos placentera.
 
-### **practicarunning.com**
+### **www.practicarunning.com/**
 **Ventajas**
 * 	Además de poseer noticias relacionadas al running, también abarca otros ámbitos importantes como la salud, la nutrición, la motivación, entre otras.
 * 	Posee un apartado de consejos que es de mucha utilidad tanto para corredores experimentados como para gente que recién está iniciando en el ámbito del running
@@ -195,7 +199,7 @@ En cuanto a los entrenamientos, puede que haya muchos competidores acerca de est
 ### Según niveles o privilegios
 * **administradores**: tienen la función de agregar, editar, o eliminar cualquier contenido de la página. También podrán darles privilegios a otros usuarios, los cuales hablaremos posteriormente.
 * **moderadores**: para gestionar el foro (eliminar posts ofensivos, agregar distintas áreas del foro, etc.). También pueden agregar eventos que ya se han realizado o eventos que se realizarán posteriormente.
-* **entrenador**: agregan contenido en la parte de "Entrenamientos" y agregan su equipo en la parte de "Running Teams".
+* **entrenador**: agregan contenido en la parte de "Entrenamientos" y pueden agregar un equipo en la parte de "Running Teams".
 * **usuario normal**: puede hacer uso del foro, para publicar o comentar publicaciones. También tienen la posibilidad de calificar los distintos eventos publicados en la página. Pueden ver los apartados de Entrenamientos y Running Teams.
 
 ### Según uso de la página
@@ -265,6 +269,7 @@ El entrenador, una vez que es aprobado su usuario,  manipulará dos áreas de la
 
 
 ## Moderador de foro
-La principal razón por la que es necesaria la existencia de un moderador es con el objetivo de regular a los usuarios y que estos se comporten según las reglas establecidas. Quienes rompan estas reglas serán advertidos y luego sancionados por incumplir dichas normativas. En el sitio, el moderador tendrá la labor de supervisar el comportamiento de los usuarios, por lo que deberá ingresar a los perfiles de cada usuario y evaluar todo su accionar. En el caso de haber realizado algún post ofensivo o comentario fuera de lugar, el moderador tendrá la potestad de advertir o sancionar según le parezca.
+El moderador estará atento al apartado de Foro, donde supervisará las distintas publicaciones y comentarios. Buscará que estas publicaciones sean acorde al tópico el cual se hace referencia. (Ejemplo: que un post de review de zapatillas no esté en el área de Carreras)
+Buscará sancionar a aquellos usuarios que no cumplan las normativas del foro. En el caso de haber realizado algún post ofensivo o comentario fuera de lugar, el moderador tendrá la potestad de advertir o sancionar según le parezca.
 
 
