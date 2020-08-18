@@ -1,5 +1,5 @@
 # Indice
-* [Revision Previa](#REVISIÓN-PREVIA)
+* [Revision Previa](#1.-REVISIÓN-PREVIA)
 # 1. REVISIÓN PREVIA
 
 ### Grupo 1: todoalabola.apphb.com
