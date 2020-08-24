@@ -2,4 +2,4 @@
 ![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/747565523440500847/unknown.png)
 
 ## Diagrama de Flujo de Registro y activación de usuarios
-![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/747576963824091226/unknown.png)
+![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/747577866165813261/unknown.png)
