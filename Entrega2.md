@@ -1,8 +1,8 @@
 ## Servidor y Usuario Administrador
 * URL Servidor: http://jaguarun.herokuapp.com/
 * Usuario Administrador:
-   * Usuario: Admin
-   * Contraseña: Admin1234
+   * Usuario: admin
+   * Contraseña: admin1234
 
 ## Diagrama de flujo de estados de usuarios
 ![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/747565523440500847/unknown.png)
