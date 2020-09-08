@@ -13,3 +13,5 @@ Para verlo mejor: https://svgshare.com/i/PSD.svg
 # Eventos
 
 ![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/752953434063372448/diagrama_de_flujo_de_estados_de_eventos.png)
+
+En la entrega actual solo hicimos los estados de activo y eliminar
