@@ -4,3 +4,12 @@
 
 Para verlo mejor: https://svgshare.com/i/PSD.svg
 
+# Diagrama de Flujo de Estados
+
+# Entrenamientos
+
+![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/752953423854567505/diagrama_de_flujo_de_estados_de_entrenamientos.png)
+
+# Eventos
+
+![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/752953434063372448/diagrama_de_flujo_de_estados_de_eventos.png)
