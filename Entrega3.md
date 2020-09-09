@@ -22,3 +22,16 @@ En la entrega actual solo hicimos los estados de activo y eliminar. (en ambos ca
 
 ## Eventos
 ![Diagrama](https://media.discordapp.net/attachments/713850231145496598/752971190141845575/unknown.png)
+
+
+## Cuentas para usar la página
+**Cuenta entrenador: **
+usuario: entrenador1
+password: trainer123
+
+**Cuenta admin**
+usuario: admin
+password: admin1234
+
+
+
