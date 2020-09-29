@@ -12,16 +12,17 @@ Para verlo mejor: https://svgshare.com/i/PSD.svg
 
 ## Eventos
 
-![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/760574907284193326/Flujo_de_paginas_de_eventos.png)
-
-En el diagrame de flujo de paginas de eventos, todo lo que es el flujo que implica agregar, modificar o eliminar un evento o su contenido, solo lo pueden realizar los administradores del sitio.
+![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/752953434063372448/diagrama_de_flujo_de_estados_de_eventos.png)
 
 # Diagrama de Flujo de Páginas
 ## Entrenamientos
 ![Diagrama](https://media.discordapp.net/attachments/713850231145496598/752971328469860484/Diagrama_Flujo_Paginas_Entrenamientos.png?width=962&height=424)
 
 ## Eventos
-![Diagrama](https://media.discordapp.net/attachments/713850231145496598/752971190141845575/unknown.png)
+![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/760574907284193326/Flujo_de_paginas_de_eventos.png)
+
+En el diagrame de flujo de paginas de eventos, todo lo que es el flujo que implica agregar, modificar o eliminar un evento o su contenido, solo lo pueden realizar los administradores del sitio.
+
 
 
 ## Cuentas para usar la página
