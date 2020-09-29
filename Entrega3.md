@@ -21,7 +21,7 @@ Para verlo mejor: https://svgshare.com/i/PSD.svg
 ## Eventos
 ![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/760574907284193326/Flujo_de_paginas_de_eventos.png)
 
-En el diagrame de flujo de paginas de eventos, todo lo que es el flujo que implica agregar, modificar o eliminar un evento o su contenido, solo lo pueden realizar los administradores del sitio.
+En el diagrama de flujo de paginas de eventos, todo lo que es el flujo que implica agregar, modificar o eliminar un evento o su contenido, solo lo pueden realizar los administradores del sitio.
 
 
 
