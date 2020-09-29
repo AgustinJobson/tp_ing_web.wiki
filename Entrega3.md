@@ -12,9 +12,9 @@ Para verlo mejor: https://svgshare.com/i/PSD.svg
 
 ## Eventos
 
-![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/752953434063372448/diagrama_de_flujo_de_estados_de_eventos.png)
+![Diagrama](https://cdn.discordapp.com/attachments/713850231145496598/760574907284193326/Flujo_de_paginas_de_eventos.png)
 
-En la entrega actual solo hicimos los estados de activo y eliminar. (en ambos casos)
+En el diagrame de flujo de paginas de eventos, todo lo que es el flujo que implica agregar, modificar o eliminar un evento o su contenido, solo lo pueden realizar los administradores del sitio.
 
 # Diagrama de Flujo de Páginas
 ## Entrenamientos
